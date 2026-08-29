@@ -1,0 +1,8 @@
+[package]
+name = "awakesl/stage"
+description = "The UI. Screens and menus: how they open, stack, get styled, and take input while they are up."
+version = "0.1.0"
+license = "MIT"
+registry = "https://github.com/UpliftGames/wally-index"
+realm = "shared"
+include = ["src", "src/**", "default.project.json", "wally.toml", "README.md", "LICENSE"]

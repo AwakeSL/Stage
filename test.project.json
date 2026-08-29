@@ -1,0 +1,11 @@
+{
+  "name": "stage-test",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "$className": "ReplicatedStorage",
+      "Stage": { "$path": "src" },
+      "Tests": { "$path": "test" }
+    }
+  }
+}
