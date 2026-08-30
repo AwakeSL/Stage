@@ -22,7 +22,9 @@ the server goes on resolving movement from the action it still holds.
 **So whoever owns focus claims and whoever owns suppression have to agree**, and the agreement has to
 be authoritative rather than a client-local property write. Design the seam with Nerve, not after it.
 
-## Built standalone
+## Development
 
-Written against its own harness and adopted second. Moving a game's code into a package
-carries that game's assumptions with it, so nothing here was lifted from one.
+```
+lune run scripts/headless      # the suite
+selene src test scripts        # lint
+```
